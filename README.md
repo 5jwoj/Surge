@@ -85,37 +85,9 @@ https://raw.githubusercontent.com/5jwoj/Surge/main/X/X_ads.sgmodule
 
 ---
 
-### 4️⃣ 拼多多打卡（自动获取 CK）— Loon 插件
-
-自动抓取拼多多登录凭证（`PDDAccessToken`），每日定时完成拼多多百亿补贴会员页签到打卡，并推送打卡结果。
-
-**功能特点**：
-- 🍪 打开拼多多百亿补贴会员页自动获取 CK
-- ⏰ 每日定时自动打卡（默认 08:18）
-- 🎁 打卡抽奖日自动跳过
-- 📊 签到成功 / 已打卡 / CK 失效 / 风控等情况推送通知
-
-**Loon 插件安装地址**：
-```
-https://raw.githubusercontent.com/5jwoj/Surge/main/pdd-daka/pdd_daka.plugin
-```
-
-**致谢**：本插件由 **5jwoj** 改写自 **TG@ZenMoFiShi** 的 Quantumult X 脚本（[ZenmoFeiShi/Qx](https://github.com/ZenmoFeiShi/Qx)），感谢原作者的无私分享！
-
-**详细文档**：[拼多多打卡 README](./pdd-daka/README.md)
-
----
-
 ## 🚀 快速开始
 
-### Loon 插件安装方法
-
-1. 打开 Loon 应用
-2. 点击「配置」->「插件」
-3. 点击右上角「+」，粘贴上方对应的插件 URL
-4. 确保已开启 MITM 并信任证书
-
-### Surge 模块安装方法
+### 安装方法
 
 1. 打开Surge应用
 2. 点击底部「模块」标签
@@ -128,7 +100,6 @@ https://raw.githubusercontent.com/5jwoj/Surge/main/pdd-daka/pdd_daka.plugin
 
 - **IPPure**：适合需要监控代理IP质量的场景，特别是访问流媒体、电商等服务
 - **Gemini Checker**：适合使用Gemini AI服务，需要找到最优节点的用户
-- **拼多多打卡**：适合需要每日自动完成拼多多百亿补贴会员签到的用户
 
 ## 📁 仓库结构
 
@@ -139,10 +110,6 @@ Surge/
 │   ├── X_ads.js             # 广告过滤脚本 (v1.0.0)
 │   ├── X_ads.plugin         # Loon 插件
 │   ├── X_ads.sgmodule       # Surge 模块
-│   └── README.md
-├── pdd-daka/                # 拼多多打卡（Loon 插件）
-│   ├── pdd_daka.js          # Loon 脚本 (v1.0.0)
-│   ├── pdd_daka.plugin      # Loon 插件
 │   └── README.md
 ├── ippure/                  # IP纯净度检测模块
 │   ├── ippure.sgmodule
